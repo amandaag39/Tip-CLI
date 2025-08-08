@@ -1,14 +1,8 @@
 #App.rb
 
-class MealOrder
-    attr_accessor :dish_name
-    attr_accessor :dish_price
-
-    def initialize(dish_name, dish_price)
-        @dish_name = dish_name
-        @dish_price = dish_price
-    end
-end
+# consider having a Meal class that does things like tracks all the dishes, calculates tip, and bill
+# Meal.new.start 
+require_relative "meal_order"
 
 receipt = []
 order_total = 0
